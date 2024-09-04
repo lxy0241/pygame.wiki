@@ -104,7 +104,7 @@ game_over_screen(): Displays the game over screen.
 
 Requirements
 
--Python 3.x
+-Python 3.12.4
 
 -Pygame library
 
